@@ -4,19 +4,20 @@
 ## Sobre o repositório
 
 Este repositório reúne a documentação técnica e as
-evidências complementares do Trabalho de Conclusão
-de Curso Alerta Queimada, desenvolvido no curso de
-Engenharia de Software do UNIVAG.
+evidências complementares do sistema Alerta Queimada,
+desenvolvido como Trabalho de Conclusão de Curso de
+Engenharia de Software do UNIVAG – Centro Universitário.
 
-Seu objetivo é possibilitar a consulta e a verificação
-dos resultados apresentados no trabalho acadêmico.
+Seu objetivo é possibilitar a consulta, a rastreabilidade
+e a verificação dos resultados apresentados no trabalho
+acadêmico.
 
 ## Identificação acadêmica
 
-- Instituição: UNIVAG – Centro Universitário
-- Curso: Bacharelado em Engenharia de Software
-- Projeto: Alerta Queimada
-- Ano: 2026
+- **Instituição:** UNIVAG – Centro Universitário
+- **Curso:** Bacharelado em Engenharia de Software
+- **Projeto:** Alerta Queimada
+- **Ano:** 2026
 
 ## Autores
 
@@ -30,14 +31,17 @@ dos resultados apresentados no trabalho acadêmico.
 
 ## Organização dos materiais
 
-| Diretório | Conteúdo |
+| Diretório | Descrição |
 |---|---|
-| [01 - Dicionário de dados](./01-dicionario-de-dados) | Estrutura do banco de dados |
-| [02 - Documentação técnica](./02-documentacao-tecnica) | Relatório técnico do sistema |
-| [03 - Testes de carga](./03-testes-de-carga) | Relatórios Apache JMeter |
-| [04 - Testes de desempenho](./04-testes-de-desempenho) | Relatórios Google Lighthouse |
-| [05 - Testes funcionais](./05-testes-funcionais) | Evidências de validação funcional |
-| [06 - Testes de segurança](./06-testes-de-seguranca) | Evidências de segurança e antifraude |
+| [01 - Dicionário de dados](./01-dicionario-de-dados) | Estrutura e descrição do banco de dados. |
+| [02 - Documentação técnica](./02-documentacao-tecnica) | Documentação técnica complementar do sistema. |
+| [03 - Testes de carga](./03-testes-de-carga) | Relatórios Apache JMeter e consumo de recursos. |
+| [04 - Testes de desempenho](./04-testes-de-desempenho) | Relatórios Google Lighthouse. |
+
+## Ferramentas de avaliação
+
+- Apache JMeter
+- Google Lighthouse
 
 ## Acesso ao sistema
 
@@ -49,14 +53,15 @@ dos resultados apresentados no trabalho acadêmico.
 
 ## Finalidade acadêmica
 
-Os materiais disponibilizados complementam os
-resultados apresentados no Trabalho de Conclusão
-de Curso.
+Os materiais disponibilizados neste repositório
+complementam os resultados apresentados no Trabalho
+de Conclusão de Curso.
 
 O sistema foi desenvolvido como prova de conceito
-funcional, sendo sua eventual utilização operacional
-condicionada às autorizações institucionais pertinentes.
+funcional, sendo sua eventual utilização em ambiente
+operacional condicionada às autorizações institucionais
+pertinentes.
 
 ---
 
-UNIVAG – Engenharia de Software – 2026
+**UNIVAG – Engenharia de Software – 2026**
