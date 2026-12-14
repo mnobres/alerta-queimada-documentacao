@@ -45,11 +45,11 @@ acadêmico.
 
 ## Acesso ao sistema
 
-[Alerta Queimada](INSERIR_LINK_DO_SISTEMA)
+[Alerta Queimada](alertaqueimada.com.br)
 
 ## Código-fonte
 
-[Repositório do código-fonte](INSERIR_LINK_DO_REPOSITORIO)
+[Repositório do código-fonte](https://github.com/luMishu/alerta-queimada-mt)
 
 ## Finalidade acadêmica
 
