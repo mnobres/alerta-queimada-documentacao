@@ -34,7 +34,7 @@ acadêmico.
 | Diretório | Descrição |
 |---|---|
 | [01 - Dicionário de dados](./01-dicionario-de-dados) | Estrutura e descrição do banco de dados. |
-| [02 - Documentação técnica](./02-documentacao-tecnica) | Documentação técnica complementar do sistema. |
+| [02 - Documentação técnica](./02-documentacao-tecnica) | Referências à documentação técnica e ao repositório oficial do código-fonte. |
 | [03 - Testes de carga](./03-testes-de-carga) | Relatórios Apache JMeter e consumo de recursos. |
 | [04 - Testes de desempenho](./04-testes-de-desempenho) | Relatórios Google Lighthouse. |
 
